@@ -1,5 +1,5 @@
-# I501 Group 2 Final Project (｡◕‿◕｡)
-### Sex Differences in Coronary Heart Disease Risk Factors
+# I501 Group 2 Final Project (｡♥‿♥｡)
+### Sex Differences in Coronary ♡Heart♡ Disease Risk Factors
 
 Jenna Phillips · Anna Meyer · Samantha Sproles
 
@@ -28,4 +28,4 @@ Jenna Phillips · Anna Meyer · Samantha Sproles
 
 ## Dataset
 
-Framingham Heart Study — 4,240 participants, 16 variables, 10-year CHD risk outcome. <3
+Framingham Heart Study — 4,240 participants, 16 variables, 10-year CHD risk outcome. ♡
