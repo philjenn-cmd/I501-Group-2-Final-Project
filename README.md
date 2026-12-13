@@ -30,7 +30,7 @@ The dataset was cleaned using MySQL and phpMyAdmin. After missing values, duplic
 **Requirements:** `pandas`, `numpy`, `matplotlib`, `scipy`, `scikit-learn`
 
 ### Analysis Notebook
-1. Download or cline this Github repository
+1. Download or clone this Github repository
 2. Make sure `framingham_clean.csv` and `Framingham_Analysis.ipynb` are located in the same directory.
 3. Open `Framingham_Analysis.ipynb` in Jupyter.
 4. Run all cells top to bottom (**Kernel -> Restart & Run All**)
