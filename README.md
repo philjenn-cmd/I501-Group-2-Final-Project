@@ -6,7 +6,7 @@ Jenna Phillips · Anna Meyer · Samantha Sproles
 ---
 
 ## Project Overview
-This is an overview that uses data from the Framingham Heart Study to look at sex differences in coronary heart disease (CHD) risk factors and predict the likelihood of developing CHD within 10 years. The analysis is a combination of SQL-based data cleaning, descriptive statistics, data visualization, and logistic regression modeling in Python. An overall model and sex-specific models were created to determine predictive performance and explore differences in cardiovascular risk factors between males and females.
+This is an overview that uses data from the Framingham Heart Study to look at sex differences in coronary heart disease (CHD) risk factors and predict the likelihood of developing CHD within 10 years. The analysis combines SQL-based data cleaning, descriptive statistics, data visualizations, statistical testing, and logistic regression modeling in Python. Baseline, class-weighted, and sex-specific models were developed to evaluate predictive performance and explore differences in cardiovascular risk factor associations between males and females.
 
 ## Dataset
 The original dataset contains 4,240 observations and 16 variables. This includes demographic characteristics, lifestyle behaviors, clinical measurements, and 10-year CHD outcomes.
@@ -17,10 +17,10 @@ The dataset was cleaned using MySQL and phpMyAdmin. After missing values, duplic
 
 | File | Description | Author |
 |---|---|---|
-| `Framingham_Analysis.ipynb` | Descriptive statistics, overall and sex-specific logistic regression models, model evaluation, and interactive CHD risk prediction tool | Jenna |
-| `Framingham_Visualizations.ipynb` | Visualizations comparing CHD risk factors by sex | Sammy |
+| `Framingham_Analysis.ipynb` | Final combined notebook containing descriptive statistics, visualizations, statistical tests, logistic regression models, model evaluation, and an interactive CHD risk prediction tool | Group |
+| `Framingham_Visualizations.ipynb` | Original visualization and statistical testing notebook | Sammy |
 | `framingham_clean.csv` | Cleaned Framingham dataset containing 4,240 observations | Group |
-| `figures/` | PNG exports of all charts | Sammy |
+| `figures/` | PNG exports of charts and visualizations | Sammy & Jenna |
 | `results/` | Exported sex-specific model performance metrics and regression coefficients | Jenna |
 
 ---
@@ -38,7 +38,7 @@ The dataset was cleaned using MySQL and phpMyAdmin. After missing values, duplic
 
 The analysis notebook uses the included cleaned CSV file and does not require a connection to the MySQL database.
 
-~ Note: `Framingham_Visualizations.ipynb` includes the original MySQL connection code used during development (requires local database credentials), followed by the visualization and analysis code.
+**Note:** `Framingham_Analysis.ipynb` is the primary notebook for the final project and includes the visualizations and statistical tests from `Framingham_Visualizations.ipynb`. The original visualizations notebook requires a MySQL database connection if executed separately. 
 
 ### Output Files
 
@@ -50,7 +50,3 @@ Detailed methodology, statistical findings, model evaluation, interpretation of 
 The interactive CHD risk prediction tool was developed for educational and research purposes only. It is not intended for clinical decision-making.
 
 ---
-
-## Dataset
-
-Framingham Heart Study — 4,240 participants, 16 variables, 10-year CHD risk outcome. ♡
