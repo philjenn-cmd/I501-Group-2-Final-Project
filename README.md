@@ -38,6 +38,8 @@ The dataset was cleaned using MySQL and phpMyAdmin. After missing values, duplic
 
 The analysis notebook uses the included cleaned CSV file and does not require a connection to the MySQL database.
 
+**Environment Note:** The JupyterHub environment might display a NumPy compatibility message when importing certain Python libraries. The message can be disregarded. The notebook executed successfully and generated the expected statistical results, visualizations, and model predictions.
+
 **Note:** `Framingham_Analysis.ipynb` is the primary notebook for the final project and includes the visualizations and statistical tests from `Framingham_Visualizations.ipynb`. The original visualizations notebook requires a MySQL database connection if executed separately. 
 
 ### Output Files
