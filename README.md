@@ -48,7 +48,7 @@ The analysis notebook uses the included cleaned CSV file and does not require a 
 - Sex-specific model performance metrics and regression coefficients are available in the `results/` folder.
 
 ## Additional Documentation
-Detailed methodology, statistical findings, model evaluation, interpretation of sex-specific risk factors, and study limitations will be discussed in the final project report.
+Detailed methodology, statistical findings, model evaluation, interpretation of sex-specific risk factors, and study limitations are included in the final project report.
 The interactive CHD risk prediction tool was developed for educational and research purposes only. It is not intended for clinical decision-making.
 
 ---
